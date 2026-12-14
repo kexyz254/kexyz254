@@ -1,4 +1,4 @@
-# Peter Ndungu Methu
+# Peter N.
 
 **Software engineer · AI evaluation · Developer tools**
 
